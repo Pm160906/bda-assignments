@@ -1,0 +1,22 @@
+TransactionID,ProductName,Category,StoreLocation,QuantitySold,UnitPrice,TransactionDate
+1,Laptop,Electronics,Delhi,2,55000,2025-01-05
+2,Mouse,Accessories,Mumbai,10,500,2025-01-06
+3,Headphones,Accessories,Bangalore,4,2500,2025-01-07
+4,Smartphone,Electronics,Chennai,3,20000,2025-01-08
+5,Notebook,Stationery,Delhi,50,60,2025-01-09
+6,Monitor,Electronics,Mumbai,1,12000,2025-01-10
+7,Keyboard,Accessories,Delhi,6,1500,2025-01-11
+8,Office Chair,Furniture,Bangalore,2,6000,2025-01-12
+9,Pen,Stationery,Chennai,100,10,2025-01-13
+10,Tablet,Electronics,Delhi,2,25000,2025-01-14
+11,Smartwatch,Electronics,Mumbai,3,8000,2025-01-15
+12,Mouse,Accessories,Chennai,8,500,2025-01-16
+13,Notebook,Stationery,Mumbai,40,60,2025-01-17
+14,Printer,Electronics,Bangalore,1,7000,2025-01-18
+15,Headphones,Accessories,Delhi,5,2500,2025-01-19
+16,Laptop,Electronics,Bangalore,1,55000,2025-01-20
+17,Keyboard,Accessories,Mumbai,,1500,2025-01-21
+18,Pen,Stationery,,30,10,2025-01-22
+19,Monitor,Electronics,Chennai,2,,2025-01-23
+20,Office Chair,Furniture,Delhi,-3,6000,2025-01-24
+21,Smartphone,Electronics,Mumbai,2,20000,2025-01-25

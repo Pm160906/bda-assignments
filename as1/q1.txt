@@ -1,0 +1,11 @@
+Task 4: Transformations vs Actions
+filter, map and reduceByKey are transformations: they return a new RDD and don't run anything. collect, count, sum and reduce are actions: they run the job and return a result to the driver.
+
+Task 5: Lazy evaluation
+t1 (filter marks > 60) and t2 (map to name and marks) are only defined, and nothing is computed, which is why the program prints "Transformations defined, but Spark has not executed anything yet." The work happens only when t2.collect() is called, and the results print after that.
+
+Task 6: DAG
+t2.toDebugString shows the lineage: ParallelCollectionRDD → filter → map. In the Spark UI (localhost:4040 → Jobs → DAG Visualization), the collect job on t2 has one stage because filter and map are pipelined. The reduceByKey job has two stages because of the shuffle.
+
+Task 7: Task distribution
+The driver builds the DAG, splits it into stages, and divides the RDD into partitions. The cluster manager assigns one task per partition to executors on worker nodes, which run in parallel and send results back to the driver. In my program, local[*] runs everything on one machine with one thread per core. reduceByKey shuffles data so the same department lands in the same partition.

@@ -1,0 +1,8 @@
+Task 5: RDD vs DataFrame
+In my program, sales.rdd shows revenue by category as RDD code using map and reduceByKey, and the DataFrame version uses groupBy and sum. An RDD is a collection of raw objects with no schema, so I have to pick fields by hand (r.getAs[Int](...)), and Spark can't look inside my functions to optimize them. A DataFrame has named, typed columns (printSchema), and Spark can optimize the query before running it. The DataFrame version is shorter and usually faster.
+
+Task 6: Execution plan and DAG
+explain(true) prints the parsed, analyzed, optimized and physical plans. In the Spark UI, the Jobs tab shows the DAG of stages for each action, and the SQL tab shows the plan graph for each query. The groupBy queries show an Exchange step, which is a shuffle and starts a new stage.
+
+Task 7: Lazy evaluation and optimization
+query is only defined, so nothing runs and the program prints "Query defined, but nothing has executed yet." Spark executes only when query.show() is called. Because it waits, Spark's Catalyst optimizer can rewrite the whole query first. In the optimized plan from explain(true), it reads only the needed columns (column pruning) and applies filters early (predicate pushdown), so less data is processed.
