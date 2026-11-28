@@ -5,9 +5,9 @@ Big Data Analytics assignments implemented in Scala using Apache Spark 3.5.7.
 
 | Folder | Topic | Files |
 |---|---|---|
-| `as1` | Student performance analysis using RDDs | `q1.scala`, `students.csv`, `theory.txt` |
-| `as2` | Sales data analysis using DataFrames | `q2.scala`, `sales.csv`, `theory.txt` |
-| `as3` | Diabetes prediction using Spark MLlib | `q3.scala`, `diabetes.csv`, `theory.txt` |
+| `as1` | Student performance analysis using RDDs | `q1.scala`, `students.csv`, `q1.txt` |
+| `as2` | Sales data analysis using DataFrames | `q2.scala`, `sales.csv`, `q2.txt` |
+| `as3` | Diabetes prediction using Spark MLlib | `q3.scala`, `diabetes.csv`, `q3.md` |
 
 ### Requirements
 - [scala-cli](https://scala-cli.virtuslab.org/)
